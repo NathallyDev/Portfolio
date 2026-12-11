@@ -1,0 +1,305 @@
+{
+ "atualizado": "2026-12-11T10:54:45Z",
+ "repos": [
+  {
+   "name": "NathallyDev",
+   "description": "Config files for my GitHub profile.",
+   "html_url": "https://github.com/NathallyDev/NathallyDev",
+   "language": null,
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "config",
+    "github-config"
+   ],
+   "updated_at": "2025-08-20T23:54:16Z",
+   "pushed_at": "2026-12-10T14:01:26Z"
+  },
+  {
+   "name": "voltage-drop-calculator",
+   "description": "Simulador de circuito RLC série",
+   "html_url": "https://github.com/NathallyDev/voltage-drop-calculator",
+   "language": "HTML",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "pytohon",
+    "rlc-circuit",
+    "simulator"
+   ],
+   "updated_at": "2026-12-01T10:42:27Z",
+   "pushed_at": "2026-12-01T10:35:56Z"
+  },
+  {
+   "name": "calculator-app",
+   "description": "Desktop application for solving basic operations on a calculator.",
+   "html_url": "https://github.com/NathallyDev/calculator-app",
+   "language": "TeX",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "calculator-application",
+    "python"
+   ],
+   "updated_at": "2026-04-09T13:54:11Z",
+   "pushed_at": "2026-04-09T13:53:05Z"
+  },
+  {
+   "name": "claude-code",
+   "description": "Claude code",
+   "html_url": "https://github.com/NathallyDev/claude-code",
+   "language": "TypeScript",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "updated_at": "2026-03-31T20:00:40Z",
+   "pushed_at": "2026-03-31T20:00:30Z"
+  },
+  {
+   "name": "filtro-Chebyshev",
+   "description": "Script Python para redução de ruído em sinais de áudio utilizando o filtro IIR Chebyshev Tipo II como técnica principal.",
+   "html_url": "https://github.com/NathallyDev/filtro-Chebyshev",
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "butterworth-filter",
+    "chebyshev-filter",
+    "songs",
+    "wiener-filter"
+   ],
+   "updated_at": "2026-03-20T14:29:31Z",
+   "pushed_at": "2026-03-20T14:27:51Z"
+  },
+  {
+   "name": "drone-project",
+   "description": "Simulação de start automático de um braço de drone",
+   "html_url": "https://github.com/NathallyDev/drone-project",
+   "language": "C++",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "arduino",
+    "arduino-uno",
+    "automatic",
+    "autostart-script",
+    "drones"
+   ],
+   "updated_at": "2026-03-20T14:14:45Z",
+   "pushed_at": "2026-02-05T22:31:19Z"
+  },
+  {
+   "name": "prometheus-grafana",
+   "description": "Monitoring an application using Grafana+Prometheus",
+   "html_url": "https://github.com/NathallyDev/prometheus-grafana",
+   "language": "HTML",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "grafana",
+    "prometheus"
+   ],
+   "updated_at": "2025-08-29T13:00:26Z",
+   "pushed_at": "2025-08-29T13:00:23Z"
+  },
+  {
+   "name": "AluraPlus-Website",
+   "description": "AluraPlus is a one-page website for an online course platform aimed at development and applications in general.",
+   "html_url": "https://github.com/NathallyDev/AluraPlus-Website",
+   "language": "HTML",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "updated_at": "2025-08-25T15:44:41Z",
+   "pushed_at": "2025-08-25T15:44:36Z"
+  },
+  {
+   "name": "Memoteca-Website",
+   "description": "Memoteca is a thought and phrase organizer application that allows you to register, list, edit and delete thoughts, including information such as content and authorship.",
+   "html_url": "https://github.com/NathallyDev/Memoteca-Website",
+   "language": "JavaScript",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "updated_at": "2025-08-25T15:42:53Z",
+   "pushed_at": "2025-08-25T15:42:49Z"
+  },
+  {
+   "name": "Florist-Website",
+   "description": "Website of a flower shop for commercial purposes",
+   "html_url": "https://github.com/NathallyDev/Florist-Website",
+   "language": "CSS",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "updated_at": "2025-08-25T15:41:05Z",
+   "pushed_at": "2025-08-25T15:41:01Z"
+  },
+  {
+   "name": "Portfolio",
+   "description": "This is my personal portfolio website, showcasing everything about me as a developer.",
+   "html_url": "https://github.com/NathallyDev/Portfolio",
+   "language": "HTML",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "css",
+    "html",
+    "javascript",
+    "portfolio",
+    "portifolio-website",
+    "vercel"
+   ],
+   "updated_at": "2026-04-08T17:50:51Z",
+   "pushed_at": "2025-08-20T23:51:24Z"
+  },
+  {
+   "name": "Data-Science",
+   "description": "Revisão de Data Science",
+   "html_url": "https://github.com/NathallyDev/Data-Science",
+   "language": "Jupyter Notebook",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "updated_at": "2025-01-14T20:25:11Z",
+   "pushed_at": "2025-01-14T20:25:07Z"
+  },
+  {
+   "name": "snake-game",
+   "description": "Snake game adapted for web",
+   "html_url": "https://github.com/NathallyDev/snake-game",
+   "language": "JavaScript",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "css",
+    "game",
+    "html",
+    "javascript",
+    "snake-game"
+   ],
+   "updated_at": "2026-04-08T17:50:53Z",
+   "pushed_at": "2025-01-09T15:52:54Z"
+  },
+  {
+   "name": "automated-spreadsheets",
+   "description": "The code takes data from an Excel spreadsheet and concatenates it into cells in a new spreadsheet, ready to automatically print labels.",
+   "html_url": "https://github.com/NathallyDev/automated-spreadsheets",
+   "language": "MATLAB",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "excel",
+    "excel-export",
+    "excel-import",
+    "matlab",
+    "matlab-script"
+   ],
+   "updated_at": "2025-01-08T14:23:17Z",
+   "pushed_at": "2025-01-08T14:23:02Z"
+  },
+  {
+   "name": "Voltage_Meter",
+   "description": "Graph plotting and PDF report generation using ARDUINO microcontroller.",
+   "html_url": "https://github.com/NathallyDev/Voltage_Meter",
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "microcontroller",
+    "pdf-generation",
+    "plotting-graphs",
+    "voltage-sensor"
+   ],
+   "updated_at": "2024-10-25T12:25:08Z",
+   "pushed_at": "2024-10-25T12:25:04Z"
+  },
+  {
+   "name": "Estagio-Target-Sistemas",
+   "description": "Soluções para as respostas ao processo seletivo da Target Sistemas",
+   "html_url": "https://github.com/NathallyDev/Estagio-Target-Sistemas",
+   "language": "Python",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "updated_at": "2024-09-26T22:24:54Z",
+   "pushed_at": "2024-09-26T22:24:51Z"
+  },
+  {
+   "name": "0005",
+   "description": null,
+   "html_url": "https://github.com/NathallyDev/0005",
+   "language": null,
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "updated_at": "2026-04-09T12:23:49Z",
+   "pushed_at": "2024-09-17T16:17:55Z"
+  },
+  {
+   "name": "noughts-and-crosses",
+   "description": "The Classic version of the game noughts and Crosses",
+   "html_url": "https://github.com/NathallyDev/noughts-and-crosses",
+   "language": "JavaScript",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "game",
+    "html",
+    "javascript",
+    "noughts-and-crosses"
+   ],
+   "updated_at": "2026-02-05T22:34:07Z",
+   "pushed_at": "2024-09-06T19:32:01Z"
+  },
+  {
+   "name": "0007",
+   "description": null,
+   "html_url": "https://github.com/NathallyDev/0007",
+   "language": "Pascal",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [],
+   "updated_at": "2026-04-09T12:25:36Z",
+   "pushed_at": "2024-08-23T16:35:57Z"
+  }
+ ]
+}
