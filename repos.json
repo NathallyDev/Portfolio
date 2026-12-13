@@ -1,6 +1,47 @@
 {
- "atualizado": "2026-12-11T10:54:45Z",
+ "atualizado": "2026-12-13T01:14:22.644Z",
  "repos": [
+  {
+   "name": "stock-api",
+   "description": "A REST API for electrical supply inventory management, built with Laravel. It covers the registration of products, categories, and suppliers; inventory inflows, outflows, and adjustments; weighted average cost; and reporting. The OpenAPI documentation is automatically generated from the code.",
+   "html_url": "https://github.com/NathallyDev/stock-api",
+   "language": "PHP",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "api",
+    "laravel"
+   ],
+   "updated_at": "2026-12-11T13:41:09Z",
+   "pushed_at": "2026-12-11T13:39:32Z",
+   "titulo_pt": "Stock api",
+   "descricao_pt": "A REST API for electrical supply inventory management, built with Laravel. It covers the registration of products, categories, and suppliers; inventory inflows, outflows, and adjustments; weighted average cost; and reporting. The OpenAPI documentation is automatically generated from the code.",
+   "titulo_en": "Stock api",
+   "descricao_en": "A REST API for electrical supply inventory management, built with Laravel. It covers the registration of products, categories, and suppliers; inventory inflows, outflows, and adjustments; weighted average cost; and reporting. The OpenAPI documentation is automatically generated from the code."
+  },
+  {
+   "name": "ladder-simulator",
+   "description": "PLC simulator using Ladder logic, right in your browser. Build rungs with contacts, coils, set/reset functions, timers, and counters; click \"Run\" and watch the power flow through the diagram as you toggle the inputs.",
+   "html_url": "https://github.com/NathallyDev/ladder-simulator",
+   "language": "JavaScript",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "clp",
+    "ladder-logic",
+    "simulator"
+   ],
+   "updated_at": "2026-12-11T14:04:16Z",
+   "pushed_at": "2026-12-11T13:09:18Z",
+   "titulo_pt": "Ladder simulator",
+   "descricao_pt": "PLC simulator using Ladder logic, right in your browser. Build rungs with contacts, coils, set/reset functions, timers, and counters; click \"Run\" and watch the power flow through the diagram as you toggle the inputs.",
+   "titulo_en": "Ladder simulator",
+   "descricao_en": "PLC simulator using Ladder logic, right in your browser. Build rungs with contacts, coils, set/reset functions, timers, and counters; click \"Run\" and watch the power flow through the diagram as you toggle the inputs."
+  },
   {
    "name": "NathallyDev",
    "description": "Config files for my GitHub profile.",
@@ -15,7 +56,35 @@
     "github-config"
    ],
    "updated_at": "2025-08-20T23:54:16Z",
-   "pushed_at": "2026-12-10T14:01:26Z"
+   "pushed_at": "2026-12-11T12:49:07Z",
+   "titulo_pt": "Nathally Dev",
+   "descricao_pt": "Config files for my GitHub profile.",
+   "titulo_en": "Nathally Dev",
+   "descricao_en": "Config files for my GitHub profile."
+  },
+  {
+   "name": "Portfolio",
+   "description": "This is my personal portfolio website, showcasing everything about me as a developer.",
+   "html_url": "https://github.com/NathallyDev/Portfolio",
+   "language": "JavaScript",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "css",
+    "html",
+    "javascript",
+    "portfolio",
+    "portifolio-website",
+    "vercel"
+   ],
+   "updated_at": "2026-12-11T12:45:27Z",
+   "pushed_at": "2026-12-11T11:45:22Z",
+   "titulo_pt": "Portfolio",
+   "descricao_pt": "This is my personal portfolio website, showcasing everything about me as a developer.",
+   "titulo_en": "Portfolio",
+   "descricao_en": "This is my personal portfolio website, showcasing everything about me as a developer."
   },
   {
    "name": "voltage-drop-calculator",
@@ -32,7 +101,11 @@
     "simulator"
    ],
    "updated_at": "2026-12-01T10:42:27Z",
-   "pushed_at": "2026-12-01T10:35:56Z"
+   "pushed_at": "2026-12-01T10:35:56Z",
+   "titulo_pt": "Voltage drop calculator",
+   "descricao_pt": "Simulador de circuito RLC série",
+   "titulo_en": "Voltage drop calculator",
+   "descricao_en": "Simulador de circuito RLC série"
   },
   {
    "name": "calculator-app",
@@ -48,7 +121,11 @@
     "python"
    ],
    "updated_at": "2026-04-09T13:54:11Z",
-   "pushed_at": "2026-04-09T13:53:05Z"
+   "pushed_at": "2026-04-09T13:53:05Z",
+   "titulo_pt": "Calculator app",
+   "descricao_pt": "Desktop application for solving basic operations on a calculator.",
+   "titulo_en": "Calculator app",
+   "descricao_en": "Desktop application for solving basic operations on a calculator."
   },
   {
    "name": "claude-code",
@@ -61,7 +138,11 @@
    "archived": false,
    "topics": [],
    "updated_at": "2026-03-31T20:00:40Z",
-   "pushed_at": "2026-03-31T20:00:30Z"
+   "pushed_at": "2026-03-31T20:00:30Z",
+   "titulo_pt": "Claude code",
+   "descricao_pt": "Claude code",
+   "titulo_en": "Claude code",
+   "descricao_en": "Claude code"
   },
   {
    "name": "filtro-Chebyshev",
@@ -79,7 +160,11 @@
     "wiener-filter"
    ],
    "updated_at": "2026-03-20T14:29:31Z",
-   "pushed_at": "2026-03-20T14:27:51Z"
+   "pushed_at": "2026-03-20T14:27:51Z",
+   "titulo_pt": "Filtro Chebyshev",
+   "descricao_pt": "Script Python para redução de ruído em sinais de áudio utilizando o filtro IIR Chebyshev Tipo II como técnica principal.",
+   "titulo_en": "Filtro Chebyshev",
+   "descricao_en": "Script Python para redução de ruído em sinais de áudio utilizando o filtro IIR Chebyshev Tipo II como técnica principal."
   },
   {
    "name": "drone-project",
@@ -98,7 +183,11 @@
     "drones"
    ],
    "updated_at": "2026-03-20T14:14:45Z",
-   "pushed_at": "2026-02-05T22:31:19Z"
+   "pushed_at": "2026-02-05T22:31:19Z",
+   "titulo_pt": "Drone project",
+   "descricao_pt": "Simulação de start automático de um braço de drone",
+   "titulo_en": "Drone project",
+   "descricao_en": "Simulação de start automático de um braço de drone"
   },
   {
    "name": "prometheus-grafana",
@@ -114,7 +203,11 @@
     "prometheus"
    ],
    "updated_at": "2025-08-29T13:00:26Z",
-   "pushed_at": "2025-08-29T13:00:23Z"
+   "pushed_at": "2025-08-29T13:00:23Z",
+   "titulo_pt": "Prometheus grafana",
+   "descricao_pt": "Monitoring an application using Grafana+Prometheus",
+   "titulo_en": "Prometheus grafana",
+   "descricao_en": "Monitoring an application using Grafana+Prometheus"
   },
   {
    "name": "AluraPlus-Website",
@@ -127,7 +220,11 @@
    "archived": false,
    "topics": [],
    "updated_at": "2025-08-25T15:44:41Z",
-   "pushed_at": "2025-08-25T15:44:36Z"
+   "pushed_at": "2025-08-25T15:44:36Z",
+   "titulo_pt": "Alura Plus Website",
+   "descricao_pt": "AluraPlus is a one-page website for an online course platform aimed at development and applications in general.",
+   "titulo_en": "Alura Plus Website",
+   "descricao_en": "AluraPlus is a one-page website for an online course platform aimed at development and applications in general."
   },
   {
    "name": "Memoteca-Website",
@@ -140,7 +237,11 @@
    "archived": false,
    "topics": [],
    "updated_at": "2025-08-25T15:42:53Z",
-   "pushed_at": "2025-08-25T15:42:49Z"
+   "pushed_at": "2025-08-25T15:42:49Z",
+   "titulo_pt": "Memoteca Website",
+   "descricao_pt": "Memoteca is a thought and phrase organizer application that allows you to register, list, edit and delete thoughts, including information such as content and authorship.",
+   "titulo_en": "Memoteca Website",
+   "descricao_en": "Memoteca is a thought and phrase organizer application that allows you to register, list, edit and delete thoughts, including information such as content and authorship."
   },
   {
    "name": "Florist-Website",
@@ -153,27 +254,11 @@
    "archived": false,
    "topics": [],
    "updated_at": "2025-08-25T15:41:05Z",
-   "pushed_at": "2025-08-25T15:41:01Z"
-  },
-  {
-   "name": "Portfolio",
-   "description": "This is my personal portfolio website, showcasing everything about me as a developer.",
-   "html_url": "https://github.com/NathallyDev/Portfolio",
-   "language": "HTML",
-   "stargazers_count": 1,
-   "forks_count": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [
-    "css",
-    "html",
-    "javascript",
-    "portfolio",
-    "portifolio-website",
-    "vercel"
-   ],
-   "updated_at": "2026-04-08T17:50:51Z",
-   "pushed_at": "2025-08-20T23:51:24Z"
+   "pushed_at": "2025-08-25T15:41:01Z",
+   "titulo_pt": "Florist Website",
+   "descricao_pt": "Website of a flower shop for commercial purposes",
+   "titulo_en": "Florist Website",
+   "descricao_en": "Website of a flower shop for commercial purposes"
   },
   {
    "name": "Data-Science",
@@ -186,7 +271,11 @@
    "archived": false,
    "topics": [],
    "updated_at": "2025-01-14T20:25:11Z",
-   "pushed_at": "2025-01-14T20:25:07Z"
+   "pushed_at": "2025-01-14T20:25:07Z",
+   "titulo_pt": "Data Science",
+   "descricao_pt": "Revisão de Data Science",
+   "titulo_en": "Data Science",
+   "descricao_en": "Revisão de Data Science"
   },
   {
    "name": "snake-game",
@@ -205,7 +294,11 @@
     "snake-game"
    ],
    "updated_at": "2026-04-08T17:50:53Z",
-   "pushed_at": "2025-01-09T15:52:54Z"
+   "pushed_at": "2025-01-09T15:52:54Z",
+   "titulo_pt": "Snake game",
+   "descricao_pt": "Snake game adapted for web",
+   "titulo_en": "Snake game",
+   "descricao_en": "Snake game adapted for web"
   },
   {
    "name": "automated-spreadsheets",
@@ -224,7 +317,11 @@
     "matlab-script"
    ],
    "updated_at": "2025-01-08T14:23:17Z",
-   "pushed_at": "2025-01-08T14:23:02Z"
+   "pushed_at": "2025-01-08T14:23:02Z",
+   "titulo_pt": "Automated spreadsheets",
+   "descricao_pt": "The code takes data from an Excel spreadsheet and concatenates it into cells in a new spreadsheet, ready to automatically print labels.",
+   "titulo_en": "Automated spreadsheets",
+   "descricao_en": "The code takes data from an Excel spreadsheet and concatenates it into cells in a new spreadsheet, ready to automatically print labels."
   },
   {
    "name": "Voltage_Meter",
@@ -242,7 +339,11 @@
     "voltage-sensor"
    ],
    "updated_at": "2024-10-25T12:25:08Z",
-   "pushed_at": "2024-10-25T12:25:04Z"
+   "pushed_at": "2024-10-25T12:25:04Z",
+   "titulo_pt": "Voltage Meter",
+   "descricao_pt": "Graph plotting and PDF report generation using ARDUINO microcontroller.",
+   "titulo_en": "Voltage Meter",
+   "descricao_en": "Graph plotting and PDF report generation using ARDUINO microcontroller."
   },
   {
    "name": "Estagio-Target-Sistemas",
@@ -255,7 +356,11 @@
    "archived": false,
    "topics": [],
    "updated_at": "2024-09-26T22:24:54Z",
-   "pushed_at": "2024-09-26T22:24:51Z"
+   "pushed_at": "2024-09-26T22:24:51Z",
+   "titulo_pt": "Estagio Target Sistemas",
+   "descricao_pt": "Soluções para as respostas ao processo seletivo da Target Sistemas",
+   "titulo_en": "Estagio Target Sistemas",
+   "descricao_en": "Soluções para as respostas ao processo seletivo da Target Sistemas"
   },
   {
    "name": "0005",
@@ -268,7 +373,11 @@
    "archived": false,
    "topics": [],
    "updated_at": "2026-04-09T12:23:49Z",
-   "pushed_at": "2024-09-17T16:17:55Z"
+   "pushed_at": "2024-09-17T16:17:55Z",
+   "titulo_pt": "0005",
+   "descricao_pt": "",
+   "titulo_en": "0005",
+   "descricao_en": ""
   },
   {
    "name": "noughts-and-crosses",
@@ -286,7 +395,11 @@
     "noughts-and-crosses"
    ],
    "updated_at": "2026-02-05T22:34:07Z",
-   "pushed_at": "2024-09-06T19:32:01Z"
+   "pushed_at": "2024-09-06T19:32:01Z",
+   "titulo_pt": "Noughts and crosses",
+   "descricao_pt": "The Classic version of the game noughts and Crosses",
+   "titulo_en": "Noughts and crosses",
+   "descricao_en": "The Classic version of the game noughts and Crosses"
   },
   {
    "name": "0007",
@@ -299,7 +412,11 @@
    "archived": false,
    "topics": [],
    "updated_at": "2026-04-09T12:25:36Z",
-   "pushed_at": "2024-08-23T16:35:57Z"
+   "pushed_at": "2024-08-23T16:35:57Z",
+   "titulo_pt": "0007",
+   "descricao_pt": "",
+   "titulo_en": "0007",
+   "descricao_en": ""
   }
  ]
 }
