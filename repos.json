@@ -1,6 +1,50 @@
 {
- "atualizado": "2026-12-13T01:14:22.644Z",
+ "atualizado": "2026-12-14T01:00:42.218Z",
  "repos": [
+  {
+   "name": "NathallyDev",
+   "description": "Config files for my GitHub profile.",
+   "html_url": "https://github.com/NathallyDev/NathallyDev",
+   "language": null,
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "config",
+    "github-config"
+   ],
+   "updated_at": "2025-08-20T23:54:16Z",
+   "pushed_at": "2026-12-13T01:22:03Z",
+   "titulo_pt": "Nathally Dev",
+   "descricao_pt": "Config files for my GitHub profile.",
+   "titulo_en": "Nathally Dev",
+   "descricao_en": "Config files for my GitHub profile."
+  },
+  {
+   "name": "Portfolio",
+   "description": "This is my personal portfolio website, showcasing everything about me as a developer.",
+   "html_url": "https://github.com/NathallyDev/Portfolio",
+   "language": "JavaScript",
+   "stargazers_count": 1,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "css",
+    "html",
+    "javascript",
+    "portfolio",
+    "portifolio-website",
+    "vercel"
+   ],
+   "updated_at": "2026-12-11T12:45:27Z",
+   "pushed_at": "2026-12-13T01:14:24Z",
+   "titulo_pt": "Portfolio",
+   "descricao_pt": "This is my personal portfolio website, showcasing everything about me as a developer.",
+   "titulo_en": "Portfolio",
+   "descricao_en": "This is my personal portfolio website, showcasing everything about me as a developer."
+  },
   {
    "name": "stock-api",
    "description": "A REST API for electrical supply inventory management, built with Laravel. It covers the registration of products, categories, and suppliers; inventory inflows, outflows, and adjustments; weighted average cost; and reporting. The OpenAPI documentation is automatically generated from the code.",
@@ -41,50 +85,6 @@
    "descricao_pt": "PLC simulator using Ladder logic, right in your browser. Build rungs with contacts, coils, set/reset functions, timers, and counters; click \"Run\" and watch the power flow through the diagram as you toggle the inputs.",
    "titulo_en": "Ladder simulator",
    "descricao_en": "PLC simulator using Ladder logic, right in your browser. Build rungs with contacts, coils, set/reset functions, timers, and counters; click \"Run\" and watch the power flow through the diagram as you toggle the inputs."
-  },
-  {
-   "name": "NathallyDev",
-   "description": "Config files for my GitHub profile.",
-   "html_url": "https://github.com/NathallyDev/NathallyDev",
-   "language": null,
-   "stargazers_count": 1,
-   "forks_count": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [
-    "config",
-    "github-config"
-   ],
-   "updated_at": "2025-08-20T23:54:16Z",
-   "pushed_at": "2026-12-11T12:49:07Z",
-   "titulo_pt": "Nathally Dev",
-   "descricao_pt": "Config files for my GitHub profile.",
-   "titulo_en": "Nathally Dev",
-   "descricao_en": "Config files for my GitHub profile."
-  },
-  {
-   "name": "Portfolio",
-   "description": "This is my personal portfolio website, showcasing everything about me as a developer.",
-   "html_url": "https://github.com/NathallyDev/Portfolio",
-   "language": "JavaScript",
-   "stargazers_count": 1,
-   "forks_count": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [
-    "css",
-    "html",
-    "javascript",
-    "portfolio",
-    "portifolio-website",
-    "vercel"
-   ],
-   "updated_at": "2026-12-11T12:45:27Z",
-   "pushed_at": "2026-12-11T11:45:22Z",
-   "titulo_pt": "Portfolio",
-   "descricao_pt": "This is my personal portfolio website, showcasing everything about me as a developer.",
-   "titulo_en": "Portfolio",
-   "descricao_en": "This is my personal portfolio website, showcasing everything about me as a developer."
   },
   {
    "name": "voltage-drop-calculator",
