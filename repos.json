@@ -1,6 +1,26 @@
 {
- "atualizado": "2026-12-17T15:50:40.859Z",
+ "atualizado": "2026-12-18T15:48:21.282Z",
  "repos": [
+  {
+   "name": "stock-api",
+   "description": "A REST API for electrical supply inventory management, built with Laravel. It covers the registration of products, categories, and suppliers; inventory inflows, outflows, and adjustments; weighted average cost; and reporting. The OpenAPI documentation is automatically generated from the code.",
+   "html_url": "https://github.com/NathallyDev/stock-api",
+   "language": "PHP",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "fork": false,
+   "archived": false,
+   "topics": [
+    "api",
+    "laravel"
+   ],
+   "updated_at": "2026-12-11T13:41:09Z",
+   "pushed_at": "2026-12-18T01:34:18Z",
+   "titulo_pt": "Stock api",
+   "descricao_pt": "A REST API for electrical supply inventory management, built with Laravel. It covers the registration of products, categories, and suppliers; inventory inflows, outflows, and adjustments; weighted average cost; and reporting. The OpenAPI documentation is automatically generated from the code.",
+   "titulo_en": "Stock api",
+   "descricao_en": "A REST API for electrical supply inventory management, built with Laravel. It covers the registration of products, categories, and suppliers; inventory inflows, outflows, and adjustments; weighted average cost; and reporting. The OpenAPI documentation is automatically generated from the code."
+  },
   {
    "name": "NathallyDev",
    "description": "Config files for my GitHub profile.",
@@ -15,7 +35,7 @@
     "github-config"
    ],
    "updated_at": "2025-08-20T23:54:16Z",
-   "pushed_at": "2026-12-16T19:32:08Z",
+   "pushed_at": "2026-12-17T15:54:47Z",
    "titulo_pt": "Nathally Dev",
    "descricao_pt": "Config files for my GitHub profile.",
    "titulo_en": "Nathally Dev",
@@ -39,7 +59,7 @@
     "vercel"
    ],
    "updated_at": "2026-12-11T12:45:27Z",
-   "pushed_at": "2026-12-16T19:29:29Z",
+   "pushed_at": "2026-12-17T15:50:42Z",
    "titulo_pt": "Portfolio",
    "descricao_pt": "This is my personal portfolio website, showcasing everything about me as a developer.",
    "titulo_en": "Portfolio",
@@ -85,26 +105,6 @@
    "descricao_pt": "PLC simulator using Ladder logic, right in your browser. Build rungs with contacts, coils, set/reset functions, timers, and counters; click \"Run\" and watch the power flow through the diagram as you toggle the inputs.",
    "titulo_en": "Ladder simulator",
    "descricao_en": "PLC simulator using Ladder logic, right in your browser. Build rungs with contacts, coils, set/reset functions, timers, and counters; click \"Run\" and watch the power flow through the diagram as you toggle the inputs."
-  },
-  {
-   "name": "stock-api",
-   "description": "A REST API for electrical supply inventory management, built with Laravel. It covers the registration of products, categories, and suppliers; inventory inflows, outflows, and adjustments; weighted average cost; and reporting. The OpenAPI documentation is automatically generated from the code.",
-   "html_url": "https://github.com/NathallyDev/stock-api",
-   "language": "PHP",
-   "stargazers_count": 0,
-   "forks_count": 0,
-   "fork": false,
-   "archived": false,
-   "topics": [
-    "api",
-    "laravel"
-   ],
-   "updated_at": "2026-12-11T13:41:09Z",
-   "pushed_at": "2026-12-15T14:40:22Z",
-   "titulo_pt": "Stock api",
-   "descricao_pt": "A REST API for electrical supply inventory management, built with Laravel. It covers the registration of products, categories, and suppliers; inventory inflows, outflows, and adjustments; weighted average cost; and reporting. The OpenAPI documentation is automatically generated from the code.",
-   "titulo_en": "Stock api",
-   "descricao_en": "A REST API for electrical supply inventory management, built with Laravel. It covers the registration of products, categories, and suppliers; inventory inflows, outflows, and adjustments; weighted average cost; and reporting. The OpenAPI documentation is automatically generated from the code."
   },
   {
    "name": "voltage-drop-calculator",
