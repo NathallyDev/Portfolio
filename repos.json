@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T16:40:21.949Z",
+ "atualizado": "2026-12-24T16:33:21.004Z",
  "repos": [
   {
    "name": "NathallyDev",
@@ -15,7 +15,7 @@
     "github-config"
    ],
    "updated_at": "2025-08-20T23:54:16Z",
-   "pushed_at": "2026-12-22T17:00:27Z",
+   "pushed_at": "2026-12-23T16:46:04Z",
    "titulo_pt": "Nathally Dev",
    "descricao_pt": "Config files for my GitHub profile.",
    "titulo_en": "Nathally Dev",
@@ -39,7 +39,7 @@
     "vercel"
    ],
    "updated_at": "2026-12-11T12:45:27Z",
-   "pushed_at": "2026-12-22T16:51:43Z",
+   "pushed_at": "2026-12-23T16:40:23Z",
    "titulo_pt": "Portfolio",
    "descricao_pt": "This is my personal portfolio website, showcasing everything about me as a developer.",
    "titulo_en": "Portfolio",
